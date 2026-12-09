@@ -6,6 +6,8 @@ All notable changes to this project are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-09
+
 ### Fixed
 - `building_info` no longer reports a worker line for a building with no workers assigned (barracks, mercenary posts
   and other workerless buildings), matching the game's own worker widget, which draws nothing when the building's
@@ -23,6 +25,7 @@ All notable changes to this project are listed here. The format follows
   and `docs/concepts.md` gains a game mechanics primer. Parameter constraints in the command catalog are filled in.
 - Every public result type has a docstring.
 - Docs and README no longer say `advance` returns events; read them with `events`.
+- Dev and CI dependency bumps only (httpx, ruff, setup-uv, uv and debian images); runtime dependencies are unchanged.
 
 ## [0.1.0] - 2026-11-10
 
@@ -55,6 +58,7 @@ First public pre-release.
 ### Known limitations
 - Tested offline only; the first live run against the game is pending.
 
-[Unreleased]: https://github.com/smwitkowski/crusader-sdk/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/smwitkowski/crusader-sdk/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/smwitkowski/crusader-sdk/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/smwitkowski/crusader-sdk/compare/v0.1.0a1...v0.1.0
 [0.1.0a1]: https://github.com/smwitkowski/crusader-sdk/releases/tag/v0.1.0a1
